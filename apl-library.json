@@ -1,20 +1,20 @@
 {
-  "name": "safetensors_streaming_cu12",
-  "package": "safetensors-streaming-cu12",
-  "version": "1.0.0",
-  "title": "مكتبة safetensors_streaming_cu12 — مكتبة safetensors_streaming_cu12 للغة APL للغة APL",
-  "description": "مكتبة safetensors_streaming_cu12 للغة APL. كلمات عربية للغة APL تلف حزمة safetensors_streaming_cu12.",
-  "entry": "safetensors_streaming_cu12_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "safetensors-streaming-cu12"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "safetensors_streaming_cu12"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-safetensors_streaming_cu12"
+ "name": "safetensors_streaming_cu12",
+ "package": "safetensors-streaming-cu12",
+ "version": "1.0.0",
+ "title": "مكتبة safetensors_streaming_cu12 للغة APL",
+ "description": "مكتبة safetensors_streaming_cu12 للغة APL. كلمات عربية للغة APL تلف حزمة safetensors_streaming_cu12.",
+ "entry": "safetensors_streaming_cu12_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "safetensors-streaming-cu12"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "safetensors_streaming_cu12"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-safetensors_streaming_cu12"
 }
